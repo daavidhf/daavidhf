@@ -21,7 +21,7 @@ I work at the intersection of biomedical engineering and applied data science: s
 
 ### 📌 Featured projects
 
-- [CHD Risk Classifier FastAPI-Docker](https://github.com/koershuis/SP_Final_Project_E) *(team project — forked, my contribution highlighted in the README)* — End-to-end ML pipeline classifying 10-year coronary heart disease risk on a 4,000+ patient cohort; I led the FastAPI service design and Docker deployment, and coordinated the team's technical review.
+- [CHD Risk Classifier FastAPI-Docker]([https://github.com/koershuis/SP_Final_Project_E](https://github.com/daavidhf/chd-classifier-api)) *(team project — forked, my contribution highlighted in the README)* — End-to-end ML pipeline classifying 10-year coronary heart disease risk on a 4,000+ patient cohort; I led the FastAPI service design and Docker deployment, and coordinated the team's technical review.
 
 - [HPDC SLURM](https://github.com/daavidhf/HPDC-SLURM) — Python orchestrator for dependent, distributed job executions on a SLURM-managed HPC cluster: job arrays, dependency chaining, and automated result consolidation.
 
