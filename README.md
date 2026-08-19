@@ -10,7 +10,8 @@ I work at the intersection of biomedical engineering and applied data science: s
 
 - 📍 Based in Barcelona, Spain
 
-- 📫 Reach me: hidalgo.fabregas.david@gmail.com · LinkedIn
+- 📫 Reach me: hidalgo.fabregas.david@gmail.com · [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas
+)
 
 
 ### 🧰 Core stack
