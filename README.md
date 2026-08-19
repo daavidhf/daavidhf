@@ -23,9 +23,9 @@ I work at the intersection of biomedical engineering and applied data science: s
 
 - [CHD Risk Classifier FastAPI-Docker](https://github.com/daavidhf/chd-classifier-api) *(team project — forked, my contribution highlighted in the README)* — End-to-end ML pipeline classifying 10-year coronary heart disease risk on a 4,000+ patient cohort; I led the FastAPI service design and Docker deployment, and coordinated the team's technical review.
 
-- [HPDC SLURM](https://github.com/daavidhf/HPDC-SLURM) — Python orchestrator for dependent, distributed job executions on a SLURM-managed HPC cluster: job arrays, dependency chaining, and automated result consolidation.
+- [HPC SLURM Job Orchestrator](https://github.com/daavidhf/hpc-slurm-orchestrator) — Python orchestrator for dependent, distributed job executions on a SLURM-managed HPC cluster: job arrays, dependency chaining, and automated result consolidation.
 
-- [BioInformatics Sequence Analysis](https://github.com/daavidhf/HPDC-BioInfo-SeqAnalysis) — Reproducible bioinformatics pipeline (FASTA parsing, DP sequence alignment, CIGAR analysis) orchestrated end-to-end with Conda + Snakemake.
+- [BioInformatics Sequence Analysis](https://github.com/daavidhf/BioInfo-SeqAnalysis) — Reproducible bioinformatics pipeline (FASTA parsing, DP sequence alignment, CIGAR analysis) orchestrated end-to-end with Conda + Snakemake.
 
 - [CS50AI](https://github.com/daavidhf/CS50AI) — Portfolio of Harvard CS50 AI problem sets (search, knowledge/logic, Bayesian inference, CSPs, RL, CNNs, NLP), each documented with design decisions and results.
 
