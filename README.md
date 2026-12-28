@@ -1,18 +1,15 @@
-**Hi, I'm David** 👋
+# Hi, I'm David
 
-**MSc student in Health Data Science** (URV, in collaboration with UB, UAB, UPC, UdG, UdL, UVic-UCC & Grenoble Alpes) | **BSc Biomedical Engineer** & **BSc Industrial Electronics and Automatic Control Engineer** (UPC, Barcelona)
+I'm a biomedical engineer, and also an industrial electronics and automatic control engineer (both BSc from UPC, Barcelona). I'm now doing the MSc in Health Data Science at URV, taught with UB, UAB, UPC, UdG, UdL, UVic-UCC and Grenoble Alpes.
 
-I work at the intersection of biomedical engineering and applied data science: signal processing, clinical data pipelines, and ML/AI systems for healthcare — with hands-on exposure to cloud infrastructure (AWS) and reproducible computing (Snakemake, SLURM, Docker).
+I work with health data: signal processing, clinical data pipelines, and ML/AI systems for healthcare. I have also worked with AWS and with tools for reproducible computing (Snakemake, SLURM, Docker).
 
-- 🧠 Interests: clinical NLP & EHR, medical imaging, survival analysis, MLOps for health data, cloud architecture for regulated environments
+I'm most interested in clinical NLP and EHR, medical imaging, survival analysis, MLOps for health data, and cloud architecture for regulated environments.
 
-- 📍 Based in Barcelona, Spain
+**Tools:** Python, R, SQL, scikit-learn, PyTorch, TensorFlow, NetworkX, AWS (EC2, S3, Lambda, VPC), Docker, SLURM, Snakemake
 
-- 📫 Reach me: hidalgo.fabregas.david@gmail.com · [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas)
+**Data I have worked with:** MIMIC-III, DICOM, ECG/PPG
 
+The pinned repositories below have the code and a README for each project.
 
-### 🧰 Core stack
-
-`Python` `R` `SQL` `scikit-learn` `PyTorch` `TensorFlow` `NetworkX` · `AWS (EC2, S3, Lambda, VPC)` `Docker` `SLURM` `Snakemake` · `MIMIC-III` `DICOM` `ECG/PPG`
-
-*(See pinned repos below for details, code, and READMEs.)*
+📍 Barcelona · 📫 hidalgo.fabregas.david@gmail.com · [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas)
