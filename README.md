@@ -39,4 +39,4 @@ Most of these come from the Master's.
 
 Python (scikit-learn, PyTorch, TensorFlow/Keras, pandas), R (tidyverse, Quarto), SQL, Docker, FastAPI, Git, Linux, SLURM, Snakemake and AWS.
 
-Languages: Spanish and Catalan (native), English (B2) and German (B1).
+I speak Spanish and Catalan, work in English and get by in German (B1).
