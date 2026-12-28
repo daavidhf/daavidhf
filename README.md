@@ -1,10 +1,12 @@
 # Hi, I'm David
 
-I'm a biomedical engineer from Barcelona, now doing the MSc in Health Data Science at Universitat Rovira i Virgili (URV). I also have a degree in industrial electronics and automatic control, both from UPC.
+I'm a Master's student in Health Data Science at URV, and a graduate of a dual BSc in Biomedical Engineering and Industrial Electronics and Automatic Control Engineering at UPC, in Barcelona.
 
-At IBEC I spent ten months analysing respiratory signals from ICU patients, and that work became a paper at IEEE EMBC 2026, with me as second author. Last summer I maintained and repaired medical equipment at Hospital de Sant Pau. What I like most is clinical data in its different forms: notes, signals, images and survival times.
+I'm a multidisciplinary engineer who combines biomedical systems knowledge with advanced data analytics. I'm currently developing machine learning pipelines and data workflows for clinical applications as part of my master's coursework, and I have foundational knowledge of cloud architectures on AWS. I'm passionate about applying AI to improve healthcare, with earlier disease detection and personalized treatments.
 
-**I'm looking for a Master's internship** in pharma, MedTech or digital health, of 6 months or more, where I could also do my Master's thesis. If that fits your team, write to me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
+I worked with respiratory signals from ICU patients as an intern at IBEC, which led to a paper at IEEE EMBC 2026 (second author), and with medical equipment as a technician at Hospital de Sant Pau.
+
+**I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis. You can reach me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
 
 ## Projects
 
@@ -35,4 +37,4 @@ Most of these come from the Master's.
 
 Python (scikit-learn, PyTorch, TensorFlow/Keras, pandas), R (tidyverse, Quarto), SQL, Docker, FastAPI, Git, Linux, SLURM, Snakemake and AWS.
 
-I speak Spanish and Catalan, work in English and get by in German.
+Languages: Spanish and Catalan (native), English (B2) and German (B1).
