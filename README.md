@@ -31,6 +31,7 @@ Most of these come from the Master's.
 - [Undiagnosed kidney disease](https://github.com/daavidhf/ckd-diagnostic-gap): in a US health survey, about 74% of the adults at high risk did not know it.
 - [Smoking and pneumonia](https://github.com/daavidhf/mimic-pneumonia-smoking-mortality): is smoking linked to mortality in MIMIC-III admissions? Many smokers only show up in the text of the discharge summaries.
 - [Heart failure in clinical notes](https://github.com/daavidhf/mimic-heart-failure-lvef): SQL and regex to find the ejection fraction in MIMIC-III notes and classify patients with it.
+- [Orthodontic measurements in children](https://github.com/daavidhf/orthodontic-mixed-models): 27 children measured from age 8 to 14. Logistic, Poisson, ordinal and mixed models in R, and multiple imputation of missing data.
 
 ### HPC and reproducible pipelines
 
