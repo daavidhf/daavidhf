@@ -8,6 +8,8 @@ I worked with respiratory signals from ICU patients as an intern at IBEC, which 
 
 **I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis.
 
+I speak Spanish and Catalan, work in English and get by in German (B1).
+
 You can reach me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
 
 ## Projects
@@ -38,5 +40,3 @@ Most of these come from the Master's.
 ## Tools I use
 
 Python (scikit-learn, PyTorch, TensorFlow/Keras, pandas), R (tidyverse, Quarto), SQL, Docker, FastAPI, Git, Linux, SLURM, Snakemake and AWS.
-
-I speak Spanish and Catalan, work in English and get by in German (B1).
