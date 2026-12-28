@@ -6,7 +6,9 @@ I'm a multidisciplinary engineer who combines biomedical systems knowledge with 
 
 I worked with respiratory signals from ICU patients as an intern at IBEC, which led to a paper at IEEE EMBC 2026 (second author), and with medical equipment as a technician at Hospital de Sant Pau.
 
-**I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis. You can reach me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
+**I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis.
+
+You can reach me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
 
 ## Projects
 
