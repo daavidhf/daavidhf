@@ -1,12 +1,14 @@
 # Hi, I'm David
 
+[hidalgo.fabregas.david@gmail.com](mailto:hidalgo.fabregas.david@gmail.com) · [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas)
+
 I'm a Master's student in Health Data Science at URV, and a graduate of a dual BSc in Biomedical Engineering and Industrial Electronics and Automatic Control Engineering at UPC, in Barcelona.
 
 I'm a multidisciplinary engineer who combines biomedical systems knowledge with advanced data analytics. I'm currently developing machine learning pipelines and data workflows for clinical applications as part of my master's coursework, and I have foundational knowledge of cloud architectures on AWS. I'm passionate about applying AI to improve healthcare, with earlier disease detection and personalized treatments.
 
 I worked with respiratory signals from ICU patients as an intern at IBEC, which led to a paper at IEEE EMBC 2026 (second author), and with medical equipment as a technician at Hospital de Sant Pau.
 
-**I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis. You can reach me at hidalgo.fabregas.david@gmail.com or on [LinkedIn](https://www.linkedin.com/in/david-hidalgo-fabregas).
+**I'm looking for a Master's internship** in pharma, MedTech or digital health under a university agreement, ideally of 6 months or more and combined with my Master's thesis.
 
 ## Projects
 
