@@ -8,7 +8,7 @@ At IBEC I spent ten months analysing respiratory signals from ICU patients, and 
 
 ## Projects
 
-Most of these come from the Master's. Each README explains the method, the limitations and, in team projects, who I worked with.
+Most of these come from the Master's.
 
 ### Machine learning and deep learning
 
